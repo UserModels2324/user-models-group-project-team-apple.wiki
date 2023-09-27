@@ -10,7 +10,7 @@ We will design an experiment testing the effects of varied contextual informatio
 
 Cold start
 
-## <u>How a cold start could potentially affect users starting to use our app?</u>
+<u>How a cold start could potentially affect users starting to use our app?</u>
 <br />
 To counteract the cold start problem we thought of two different approaches:
 * Pre-test
