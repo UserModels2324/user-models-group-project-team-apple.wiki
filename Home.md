@@ -10,7 +10,7 @@ We will design an experiment testing the effects of varied contextual informatio
 
 ## Cold start
 
-<u>How a cold start could potentially affect users starting to use our app?</u>
+## <u>How a cold start could potentially affect users starting to use our app?</u>
 To counteract the cold start problem we thought of two different approaches:
 * Pre-test
 Provide every user with an initial test (e.g., with 3 items per continent) so that we can create a start-up user model that has a rough idea of the knowledge for that user. This can be used to initialize the different variables of the algorithm depending on how well a user knows the capitals of each continent. A disadvantage of this approach is that merely providing 3 items as a measure of knowledge for a whole continent may be inadequate, however in the interest of time the initial test should be relatively short.
