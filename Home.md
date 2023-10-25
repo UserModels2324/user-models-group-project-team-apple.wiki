@@ -17,8 +17,16 @@ To counteract the cold start problem we thought of two different approaches:
 Provide every user with an initial test (e.g., with 3 items per continent) so that we can create a start-up user model that has a rough idea of the knowledge for that user. This can be used to initialize the different variables of the algorithm depending on how well a user knows the capitals of each continent. A disadvantage of this approach is that merely providing 3 items as a measure of knowledge for a whole continent may be inadequate, however in the interest of time the initial test should be relatively short.
 
 * Averaged data from previous participants <br />
-Another approach could be to initially collect data from 20 participants, and average their data so as to form an average-user-model. These parameters would be used to tune the algorithm of the app and consnequently determine an estimate for the knowledge of the average user. Although this is not as personalized as the approach above, it nevertheless guarantees that the starting parameters will be relatively close the level of knowledge of most users.
+Another approach could be to initially collect data from 20 participants, and average their data so as to form an average-user-model. These parameters would be used to tune the algorithm of the app and consequently determine an estimate for the knowledge of the average user. Although this is not as personalized as the approach above, it nevertheless guarantees that the starting parameters will be relatively close the level of knowledge of most users.
 
+
+## Testing the system
+In order to test our system, we will have participants do a session of one hour in which they will try to learn the capitals of different countries in the world. To see whether added context helps the remembering process, we will have each item randomized for every participant. This means that for one participant the item "France - Paris" might be in condition 1, while for another participant, this same item might be in condition 2. With this, we will test whether the reaction time improves with different conditions or not. For the different conditions, we have:
+
+- Condition 1: No context - The front of the flashcard contains the question (e.g. What is the capital of France?), while the back of the flashcard shows whether the answer is correct or not (e.g. The capital of France is Paris).
+- Condition 2: Text context - The same front of flashcard, while the back shows the correct answer plus some text context.
+- Condition 3: Text and image context - Same as condition 2, but an image is added to the back of the flashcard which is in line with the text.
+- Condition 4: Question context - Adding a question on the front of the flashcard which relates to the context on the back of the flashcard.
 
 
 
